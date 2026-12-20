@@ -1,0 +1,6 @@
+{
+  "name": "परीक्षासेतु — हिंदी मॉक टेस्ट और क्विज़",
+  "description": "SSC, Railway, UP Police, सामान्य ज्ञान, विज्ञान और डेली करेंट अफेयर्स के लिए फ्री हिंदी ऑनलाइन मॉक टेस्ट, टाइमर, नेगेटिव मार्किंग, व्याख्या और नोट्स वेबसाइट।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
