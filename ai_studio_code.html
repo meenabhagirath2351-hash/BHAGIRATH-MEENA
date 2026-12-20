@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IQ Master India - फ्री ऑनलाइन मॉक टेस्ट, GK क्विज़ एवं स्टडी नोट्स</title>
+  <meta name="description" content="IQ Master India (iqmasterindia.digital) पर SSC, Railway, Police व सभी प्रतियोगी परीक्षाओं के लिए फ्री हिंदी मॉक टेस्ट, IQ क्विज़ और स्टडी नोट्स पाएं।" />
+
+  <!-- Google AdSense Verification Meta Tag -->
+  <meta name="google-adsense-account" content="ca-pub-5599136683376402">
+
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --warning: #d97706;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* हेडर व नेविगेशन */
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #fff;
+      padding: 16px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      margin-bottom: 3px;
+      letter-spacing: 0.3px;
+    }
+
+    header p {
+      font-size: 0.9rem;
+      opacity: 0.92;
+    }
+
+    nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 10px 12px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .nav-btn:hover, .nav-btn.active {
+      background: #eff6ff;
+      color: var(--primary-dark);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 14px;
+      flex: 1;
+    }
+
+    .ad-box {
+      background: #e2e8f0;
+      border: 1px dashed #94a3b8;
+      color: #475569;
+      text-align: center;
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+      font-size: 0.85rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      margin-bottom: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    /* क्विज़ ग्रिड */
+    .quiz-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 14px;
+    }
+
+    .quiz-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .quiz-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
+      border-color: var(--primary);
+    }
+
+    .quiz-tag {
+      display: inline-block;
+      background: #dbeafe;
+      color: var(--primary-dark);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+      width: fit-content;
+    }
+
+    .quiz-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+
+    .quiz-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    /* बटन */
+    .btn {
+      display: inline-block;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 18px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: background 0.2s, opacity 0.2s;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      width: 100%;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      background: #cbd5e1;
+    }
+
+    .btn-success {
+      background: var(--success);
+      color: #fff;
+    }
+
+    .btn-success:hover {
+      background: #15803d;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .promo-banner {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 1px solid #f59e0b;
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .promo-banner h3 {
+      font-size: 1.05rem;
+      color: #92400e;
+    }
+
+    .promo-banner p {
+      font-size: 0.88rem;
+      color: #78350f;
+    }
+
+    .promo-btn {
+      background: #d97706;
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* क्विज़ स्क्रीन */
+    .quiz-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+
+    .timer-badge {
+      background: #fee2e2;
+      color: var(--danger);
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 99px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    .palette {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .palette-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .palette-btn.answered {
+      background: #dcfce7;
+      border-color: var(--success);
+      color: #166534;
+    }
+
+    .palette-btn.active {
+      border: 2px solid var(--primary);
+      background: #dbeafe;
+      color: var(--primary-dark);
+    }
+
+    .question-text {
+      font-size: 1.12rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .option-item {
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: all 0.15s;
+      background: #fff;
+    }
+
+    .option-item:hover {
+      border-color: #93c5fd;
+      background: #f8fafc;
+    }
+
+    .option-item.selected {
+      border-color: var(--primary);
+      background: #eff6ff;
+      font-weight: 600;
+    }
+
+    .option-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .option-item.selected .option-letter {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .quiz-actions {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .quiz-actions-left {
+      display: flex;
+      gap: 8px;
+    }
+
+    /* रिजल्ट स्क्रीन */
+    .result-summary {
+      text-align: center;
+      padding: 10px 0 20px;
+    }
+
+    .score-circle {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: #eff6ff;
+      border: 6px solid var(--primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 14px auto;
+    }
+
+    .score-circle span {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 18px 0;
+    }
+
+    @media (max-width: 550px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .stat-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.2rem;
+    }
+
+    .review-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 12px;
+      background: #fff;
+    }
+
+    .review-item.correct-box { border-left: 5px solid var(--success); }
+    .review-item.wrong-box { border-left: 5px solid var(--danger); }
+    .review-item.skipped-box { border-left: 5px solid var(--warning); }
+
+    .explanation {
+      margin-top: 8px;
+      padding: 8px 12px;
+      background: #f8fafc;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      color: #334155;
+    }
+
+    /* स्टडी नोट्स व आर्टिकल */
+    .note-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+      background: #f8fafc;
+    }
+
+    .note-card h3 {
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    .note-card ul {
+      margin-left: 20px;
+      margin-top: 6px;
+    }
+
+    .note-card li {
+      margin-bottom: 4px;
+      font-size: 0.94rem;
+    }
+
+    /* कॉन्टैक्ट फॉर्म */
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 5px;
+      font-size: 0.92rem;
+    }
+
+    .form-group input, .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+
+    /* पॉलिसी टेक्स्ट */
+    .policy-text h3 {
+      margin-top: 14px;
+      margin-bottom: 6px;
+      font-size: 1.05rem;
+      color: var(--primary-dark);
+    }
+
+    .policy-text p, .policy-text li {
+      font-size: 0.94rem;
+      color: #334155;
+      margin-bottom: 8px;
+    }
+
+    .policy-text ul {
+      margin-left: 20px;
+    }
+
+    /* मॉडल */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 999;
+    }
+
+    .modal-box {
+      background: #fff;
+      border-radius: 14px;
+      max-width: 400px;
+      width: 100%;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+      justify-content: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px 14px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+      margin-top: auto;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      color: var(--primary-dark);
+      cursor: pointer;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .footer-links button:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🧠 IQ Master India</h1>
+    <p>SSC, Railway, Police व सभी प्रतियोगी परीक्षाओं के लिए फ्री मॉक टेस्ट एवं GK हब</p>
+  </header>
+
+  <nav>
+    <button class="nav-btn active" onclick="navigateTo('home-screen', this)">🏠 मॉक टेस्ट</button>
+    <button class="nav-btn" onclick="navigateTo('notes-screen', this)">📖 स्टडी नोट्स</button>
+    <button class="nav-btn" onclick="navigateTo('about-screen', this)">ℹ️ हमारे बारे में</button>
+    <button class="nav-btn" onclick="navigateTo('contact-screen', this)">📩 संपर्क करें</button>
+  </nav>
+
+  <div class="container">
+    <!-- विज्ञापन की जगह -->
+    <div class="ad-box">
+      📢 विज्ञापन स्थान — IQ Master India (Google AdSense / स्पॉन्सर बैनर)
+    </div>
+
+    <!-- 1. होम स्क्रीन -->
+    <section id="home-screen">
+      <div class="card">
+        <h2 class="section-title">📝 उपलब्ध फ्री ऑनलाइन मॉक टेस्ट</h2>
+        <p style="font-size: 0.92rem; color: var(--muted); margin-bottom: 16px;">
+          नीचे दिए गए विषयों में से कोई भी टेस्ट चुनें और टाइमर के साथ अपनी परीक्षा की तैयारी जांचें। टेस्ट पूरा होते ही आपको तुरंत स्कोर और सभी प्रश्नों की व्याख्या मिलेगी।
+        </p>
+        <div id="quiz-list" class="quiz-grid"></div>
+      </div>
+
+      <div class="promo-banner">
+        <div>
+          <h3>🔥 1000+ महत्वपूर्ण प्रश्नों की स्पेशल PDF ई-बुक</h3>
+          <p>डेली करेंट अफेयर्स और फ्री नोट्स के लिए IQ Master India के Telegram चैनल से जुड़ें।</p>
+        </div>
+        <a href="#" class="promo-btn" onclick="alert('यहाँ अपना Telegram चैनल या PDF लिंक लगाएं!'); return false;">
+          Telegram से जुड़ें →
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. क्विज़ स्क्रीन -->
+    <section id="quiz-screen" class="hidden">
+      <div class="card">
+        <div class="quiz-topbar">
+          <div>
+            <h2 id="quiz-title" style="font-size: 1.15rem;">टेस्ट का नाम</h2>
+            <small id="question-progress" style="color: var(--muted);">प्रश्न 1 / 5</small>
+          </div>
+          <div class="timer-badge">⏳ समय: <span id="timer-display">05:00</span></div>
+        </div>
+
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+
+        <div id="question-palette" class="palette"></div>
+        <div id="question-text" class="question-text"></div>
+        <div id="options-container" class="options-list"></div>
+
+        <div class="quiz-actions">
+          <div class="quiz-actions-left">
+            <button id="prev-btn" class="btn btn-secondary">← पिछला</button>
+            <button id="clear-btn" class="btn btn-outline">साफ़ करें</button>
+          </div>
+          <div style="display: flex; gap: 8px;">
+            <button id="next-btn" class="btn btn-primary" style="width: auto;">अगला →</button>
+            <button id="submit-quiz-btn" class="btn btn-success">सबमिट करें ✔</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. रिजल्ट स्क्रीन -->
+    <section id="result-screen" class="hidden">
+      <div class="card">
+        <div class="result-summary">
+          <h2 id="result-quiz-title">परीक्षा परिणाम</h2>
+          <p id="score-badge" style="font-weight: 600; color: var(--primary); margin-top: 4px;"></p>
+          <div class="score-circle">
+            <span id="score-main">0/0</span>
+            <small style="color: var(--muted);">अंक</small>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-box">
+              <strong id="stat-correct" style="color: var(--success);">0</strong>
+              <small>सही उत्तर</small>
+            </div>
+            <div class="stat-box">
+              <strong id="stat-wrong" style="color: var(--danger);">0</strong>
+              <small>गलत उत्तर</small>
+            </div>
+            <div class="stat-box">
+              <strong id="stat-skipped" style="color: var(--warning);">0</strong>
+              <small>छोड़े गए</small>
+            </div>
+            <div class="stat-box">
+              <strong id="stat-percent" style="color: var(--primary);">0%</strong>
+              <small>प्रतिशत</small>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <button id="retry-btn" class="btn btn-primary" style="width: auto;">🔄 दोबारा टेस्ट दें</button>
+            <button id="home-btn" class="btn btn-secondary">🏠 सभी टेस्ट देखें</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="section-title">📖 विस्तृत उत्तर समीक्षा (Solutions)</h3>
+        <div id="review-container"></div>
+      </div>
+    </section>
+
+    <!-- 4. स्टडी नोट्स स्क्रीन -->
+    <section id="notes-screen" class="hidden">
+      <div class="card">
+        <h2 class="section-title">📖 महत्वपूर्ण परीक्षा स्टडी नोट्स (GK & GS)</h2>
+
+        <div class="note-card">
+          <h3>1. भारतीय संविधान के प्रमुख अनुच्छेद (Important Articles)</h3>
+          <p>प्रतियोगी परीक्षाओं में संविधान के अनुच्छेदों से हर बार 2 से 3 प्रश्न पूछे जाते हैं:</p>
+          <ul>
+            <li><strong>अनुच्छेद 14:</strong> विधि के समक्ष समता (Equality before law)।</li>
+            <li><strong>अनुच्छेद 17:</strong> अस्पृश्यता का अंत (Abolition of Untouchability)।</li>
+            <li><strong>अनुच्छेद 21:</strong> प्राण और दैहिक स्वतंत्रता का संरक्षण।</li>
+            <li><strong>अनुच्छेद 21A:</strong> 6 से 14 वर्ष के बच्चों को निःशुल्क और अनिवार्य शिक्षा का अधिकार।</li>
+            <li><strong>अनुच्छेद 32:</strong> संवैधानिक उपचारों का अधिकार (डॉ. अंबेडकर ने इसे 'संविधान की आत्मा' कहा)।</li>
+            <li><strong>अनुच्छेद 52:</strong> भारत का राष्ट्रपति।</li>
+            <li><strong>अनुच्छेद 352, 356, 360:</strong> क्रमशः राष्ट्रीय आपातकाल, राष्ट्रपति शासन और वित्तीय आपातकाल।</li>
+          </ul>
+        </div>
+
+        <div class="note-card">
+          <h3>2. प्रमुख विटामिन व उनकी कमी से होने वाले रोग</h3>
+          <p>सामान्य विज्ञान (General Science) में विटामिन से जुड़े महत्वपूर्ण तथ्य:</p>
+          <ul>
+            <li><strong>विटामिन A (रेटिनॉल):</strong> कमी से रतौंधी (Night Blindness) रोग होता है। मुख्य स्रोत: गाजर, पपीता।</li>
+            <li><strong>विटामिन B1 (थायमिन):</strong> कमी से बेरी-बेरी रोग होता है।</li>
+            <li><strong>विटामिन C (एस्कॉर्बिक एसिड):</strong> कमी से स्कर्वी (मसूड़ों से खून आना) रोग होता है। मुख्य स्रोत: आंवला, नींबू।</li>
+            <li><strong>विटामिन D (कैल्सीफेरॉल):</strong> कमी से बच्चों में रिकेट्स (सूखा रोग) होता है। मुख्य स्रोत: सूर्य का प्रकाश।</li>
+            <li><strong>विटामिन K (फिलोक्विनोन):</strong> रक्त का थक्का जमाने में सहायक।</li>
+          </ul>
+        </div>
+
+        <div class="note-card">
+          <h3>3. भारत के प्रमुख राष्ट्रीय उद्यान (National Parks)</h3>
+          <ul>
+            <li><strong>जिम कॉर्बेट राष्ट्रीय उद्यान:</strong> उत्तराखंड (भारत का पहला राष्ट्रीय उद्यान, 1936)।</li>
+            <li><strong>काजीरंगा राष्ट्रीय उद्यान:</strong> असम (एक सींग वाले गैंडे के लिए प्रसिद्ध)।</li>
+            <li><strong>गिर राष्ट्रीय उद्यान:</strong> गुजरात (एशियाई शेरों के लिए प्रसिद्ध)।</li>
+            <li><strong>रणथंभौर व सरिस्का:</strong> राजस्थान।</li>
+            <li><strong>कान्हा व पन्ना राष्ट्रीय उद्यान:</strong> मध्य प्रदेश।</li>
+          </ul>
+        </div>
+
+        <div class="note-card">
+          <h3>4. कंप्यूटर की बेसिक फुल फॉर्म्स (Computer Full Forms)</h3>
+          <ul>
+            <li><strong>CPU:</strong> Central Processing Unit (कंप्यूटर का मस्तिष्क)।</li>
+            <li><strong>RAM:</strong> Random Access Memory।</li>
+            <li><strong>ROM:</strong> Read Only Memory।</li>
+            <li><strong>URL:</strong> Uniform Resource Locator।</li>
+            <li><strong>HTTP:</strong> HyperText Transfer Protocol।</li>
+            <li><strong>PDF:</strong> Portable Document Format।</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. हमारे बारे में (About Us) -->
+    <section id="about-screen" class="hidden">
+      <div class="card policy-text">
+        <h2 class="section-title">ℹ️ हमारे बारे में (About IQ Master India)</h2>
+        <p><strong>IQ Master India (iqmasterindia.digital)</strong> में आपका स्वागत है। यह एक निःशुल्क ऑनलाइन शैक्षिक प्लेटफॉर्म है, जिसे विशेष रूप से भारत के छात्रों और प्रतियोगी परीक्षाओं की तैयारी करने वाले अभ्यर्थियों के लिए बनाया गया है।</p>
+        <h3>हमारा उद्देश्य:</h3>
+        <p>हमारा लक्ष्य हर छात्र तक सरल हिंदी भाषा में गुणवत्तापूर्ण मॉक टेस्ट, सामान्य ज्ञान (GK), सामान्य विज्ञान, IQ/रीजनिंग क्विज़ और महत्वपूर्ण स्टडी नोट्स बिल्कुल मुफ्त पहुँचाना है।</p>
+        <h3>यहाँ आपको क्या मिलता है?</h3>
+        <ul>
+          <li>SSC, Railway, State Police, CTET व अन्य परीक्षाओं के लिए ऑनलाइन प्रैक्टिस टेस्ट।</li>
+          <li>असली परीक्षा जैसा टाइमर और तुरंत स्कोर विश्लेषण।</li>
+          <li>प्रत्येक प्रश्न की आसान व्याख्या (Explanation)।</li>
+          <li>महत्वपूर्ण परीक्षा उपयोगी शॉर्ट नोट्स।</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. संपर्क करें (Contact Us) -->
+    <section id="contact-screen" class="hidden">
+      <div class="card">
+        <h2 class="section-title">📩 संपर्क करें (Contact Us)</h2>
+        <p style="font-size: 0.94rem; color: var(--muted); margin-bottom: 14px;">
+          यदि आपको किसी प्रश्न के उत्तर में कोई सुधार बताना हो, नया विषय जुड़वाना हो, या कोई सुझाव देना हो, तो आप नीचे दिए फॉर्म या ईमेल के माध्यम से हमसे संपर्क कर सकते हैं।
+        </p>
+        <p style="margin-bottom: 16px; font-size: 0.95rem;">
+          📧 ईमेल: <strong>contact@iqmasterindia.digital</strong> &nbsp;|&nbsp; 🌐 वेबसाइट: <strong>https://iqmasterindia.digital</strong>
+        </p>
+        <form onsubmit="handleContactSubmit(event)">
+          <div class="form-group">
+            <label for="c-name">आपका नाम</label>
+            <input type="text" id="c-name" required placeholder="अपना नाम लिखें" />
+          </div>
+          <div class="form-group">
+            <label for="c-email">आपका ईमेल</label>
+            <input type="email" id="c-email" required placeholder="example@gmail.com" />
+          </div>
+          <div class="form-group">
+            <label for="c-msg">संदेश / सुझाव</label>
+            <textarea id="c-msg" rows="4" required placeholder="अपना संदेश यहाँ लिखें..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: auto;">संदेश भेजें</button>
+          <p id="contact-status" style="margin-top: 10px; color: var(--success); font-weight: 600;"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 7. Privacy Policy -->
+    <section id="privacy-screen" class="hidden">
+      <div class="card policy-text">
+        <h2 class="section-title">🔒 गोपनीयता नीति (Privacy Policy)</h2>
+        <p><strong>IQ Master India (iqmasterindia.digital)</strong> पर हम अपने उपयोगकर्ताओं की गोपनीयता का पूरा सम्मान करते हैं। यह दस्तावेज़ बताता है कि हमारी वेबसाइट पर किस प्रकार की जानकारी एकत्र और उपयोग की जाती है।</p>
+        <h3>1. लॉग फ़ाइलें और व्यक्तिगत डेटा</h3>
+        <p>हमारी वेबसाइट पर मॉक टेस्ट देने के लिए किसी प्रकार का लॉगिन या व्यक्तिगत डेटा अनिवार्य नहीं है। मानक वेब सर्वर लॉग के तहत ब्राउज़र प्रकार, समय और सामान्य ट्रैफ़िक आंकड़े विश्लेषण के लिए उपयोग हो सकते हैं।</p>
+        <h3>2. कुकीज़ और Google AdSense</h3>
+        <p>हमारी वेबसाइट पर विज्ञापन दिखाने के लिए Google जैसे थर्ड-पार्टी विक्रेता कुकीज़ (Cookies) का उपयोग कर सकते हैं:</p>
+        <ul>
+          <li>Google विज्ञापन दिखाने के लिए DART कुकीज़ का उपयोग करता है, जिससे उपयोगकर्ताओं को उनकी रुचि के अनुसार विज्ञापन दिखते हैं।</li>
+          <li>उपयोगकर्ता Google की <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">विज्ञापन और सामग्री नेटवर्क गोपनीयता नीति</a> पर जाकर इस कुकी के उपयोग से बाहर निकल (Opt out) सकते हैं।</li>
+        </ul>
+        <h3>3. सहमति</h3>
+        <p>हमारी वेबसाइट का उपयोग करके आप हमारी गोपनीयता नीति और इसकी शर्तों से अपनी सहमति प्रदान करते हैं। किसी भी प्रश्न के लिए contact@iqmasterindia.digital पर संपर्क करें।</p>
+      </div>
+    </section>
+
+    <!-- 8. Disclaimer -->
+    <section id="disclaimer-screen" class="hidden">
+      <div class="card policy-text">
+        <h2 class="section-title">⚠️ अस्वीकरण (Disclaimer)</h2>
+        <p><strong>IQ Master India (iqmasterindia.digital)</strong> पर उपलब्ध सभी मॉक टेस्ट, प्रश्न-उत्तर और स्टडी नोट्स केवल शैक्षिक अभ्यास और जानकारी के उद्देश्य से तैयार किए गए हैं।</p>
+        <p>हम सभी प्रश्नों और तथ्यों को 100% सटीक रखने का पूरा प्रयास करते हैं, फिर भी किसी मानवीय त्रुटि या टाइपिंग की गलती के लिए वेबसाइट उत्तरदायी नहीं होगी। परीक्षा से संबंधित अंतिम व आधिकारिक जानकारी के लिए कृपया संबंधित परीक्षा बोर्ड की आधिकारिक वेबसाइट ही देखें।</p>
+        <p>यह एक स्वतंत्र शैक्षिक वेबसाइट है और इसका किसी भी सरकारी संस्था या परीक्षा आयोग से कोई आधिकारिक संबंध नहीं है।</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- सबमिट कन्फर्मेशन मॉडल -->
+  <div id="submit-modal" class="modal-overlay hidden">
+    <div class="modal-box">
+      <h3>टेस्ट सबमिट करें?</h3>
+      <p id="modal-msg" style="color: var(--muted); margin-top: 8px; font-size: 0.92rem;"></p>
+      <div class="modal-actions">
+        <button id="cancel-submit-btn" class="btn btn-secondary">वापस जाएं</button>
+        <button id="confirm-submit-btn" class="btn btn-success">हाँ, सबमिट करें</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-links">
+      <button onclick="navigateTo('home-screen')">होम</button>
+      <button onclick="navigateTo('notes-screen')">स्टडी नोट्स</button>
+      <button onclick="navigateTo('about-screen')">About Us</button>
+      <button onclick="navigateTo('contact-screen')">Contact Us</button>
+      <button onclick="navigateTo('privacy-screen')">Privacy Policy</button>
+      <button onclick="navigateTo('disclaimer-screen')">Disclaimer</button>
+    </div>
+    © 2026 IQ Master India (iqmasterindia.digital) | सभी अधिकार सुरक्षित
+  </footer>
+
+  <script>
+    // =========================================================================
+    // मॉक टेस्ट डेटा (यहाँ आप और नए टेस्ट व सवाल आसानी से जोड़ सकते हैं)
+    // =========================================================================
+    const quizzes = [
+      {
+        id: "gk-1",
+        category: "सामान्य ज्ञान (GK)",
+        title: "भारत एवं विश्व GK मॉक टेस्ट - 1",
+        timeMinutes: 5,
+        questions: [
+          {
+            q: "भारत के संविधान को संविधान सभा द्वारा कब अपनाया गया था?",
+            options: ["15 अगस्त 1947", "26 नवंबर 1949", "26 जनवरी 1950", "2 अक्टूबर 1948"],
+            answer: 1,
+            explanation: "भारतीय संविधान को 26 नवंबर 1949 को अपनाया गया था और यह 26 जनवरी 1950 को लागू हुआ।"
+          },
+          {
+            q: "भारत में सबसे लंबी तटरेखा (Coastline) किस राज्य की है?",
+            options: ["महाराष्ट्र", "तमिलनाडु", "गुजरात", "आंध्र प्रदेश"],
+            answer: 2,
+            explanation: "गुजरात की तटरेखा भारत में सबसे लंबी है (लगभग 1600 किमी)।"
+          },
+          {
+            q: "किस ग्रह को 'लाल ग्रह' (Red Planet) के नाम से जाना जाता है?",
+            options: ["शुक्र", "मंगल", "बृहस्पति", "शनि"],
+            answer: 1,
+            explanation: "आयरन ऑक्साइड की अधिकता के कारण मंगल ग्रह लाल दिखाई देता है।"
+          },
+          {
+            q: "भारत का राष्ट्रीय गान 'जन गण मन' मूल रूप से किस भाषा में लिखा गया था?",
+            options: ["हिंदी", "संस्कृत", "बंगाली", "मराठी"],
+            answer: 2,
+            explanation: "रवींद्रनाथ टैगोर ने 'जन गण मन' मूल रूप से बंगाली भाषा में लिखा था।"
+          },
+          {
+            q: "मानव शरीर की सबसे बड़ी ग्रंथि (Gland) कौन-सी है?",
+            options: ["पीयूष ग्रंथि", "थायरॉइड", "यकृत (Liver)", "अग्नाशय"],
+            answer: 2,
+            explanation: "यकृत (Liver) मानव शरीर की सबसे बड़ी आंतरिक ग्रंथि है।"
+          }
+        ]
+      },
+      {
+        id: "science-1",
+        category: "सामान्य विज्ञान",
+        title: "भौतिक व जीव विज्ञान क्विज़ - 1",
+        timeMinutes: 5,
+        questions: [
+          {
+            q: "विटामिन C की कमी से कौन-सा रोग होता है?",
+            options: ["रतौंधी", "बेरी-बेरी", "स्कर्वी", "रिकेट्स"],
+            answer: 2,
+            explanation: "विटामिन C (एस्कॉर्बिक एसिड) की कमी से मसूड़ों से संबंधित रोग 'स्कर्वी' होता है।"
+          },
+          {
+            q: "विद्युत धारा (Electric Current) का SI मात्रक क्या है?",
+            options: ["वोल्ट", "एम्पियर", "ओम", "वाट"],
+            answer: 1,
+            explanation: "विद्युत धारा को एम्पियर (Ampere) में मापा जाता है।"
+          },
+          {
+            q: "प्रकाश वर्ष (Light Year) किसकी इकाई है?",
+            options: ["समय", "दूरी", "प्रकाश की तीव्रता", "वेग"],
+            answer: 1,
+            explanation: "प्रकाश वर्ष खगोलीय दूरी मापने की इकाई है।"
+          },
+          {
+            q: "पौधों में प्रकाश संश्लेषण (Photosynthesis) के लिए कौन-सी गैस आवश्यक है?",
+            options: ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "हाइड्रोजन"],
+            answer: 2,
+            explanation: "पौधे सूर्य के प्रकाश की उपस्थिति में कार्बन डाइऑक्साइड और जल से भोजन बनाते हैं।"
+          },
+          {
+            q: "सामान्य मानव रक्त का pH मान लगभग कितना होता है?",
+            options: ["5.5", "7.4", "8.8", "6.2"],
+            answer: 1,
+            explanation: "मानव रक्त हल्का क्षारीय होता है और इसका pH मान लगभग 7.4 होता है।"
+          }
+        ]
+      },
+      {
+        id: "history-1",
+        category: "इतिहास व राजव्यवस्था",
+        title: "SSC / Railway स्पेशल टेस्ट - 1",
+        timeMinutes: 5,
+        questions: [
+          {
+            q: "पानीपत का प्रथम युद्ध (1526) किनके बीच लड़ा गया था?",
+            options: ["अकबर और हेमू", "बाबर और इब्राहिम लोदी", "शेरशाह और हुमायूँ", "अहमद शाह अब्दाली और मराठा"],
+            answer: 1,
+            explanation: "1526 में बाबर ने इब्राहिम लोदी को हराकर भारत में मुगल साम्राज्य की नींव रखी।"
+          },
+          {
+            q: "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई थी?",
+            options: ["1885", "1905", "1919", "1920"],
+            answer: 0,
+            explanation: "भारतीय राष्ट्रीय कांग्रेस की स्थापना 28 दिसंबर 1885 को मुंबई में हुई थी।"
+          },
+          {
+            q: "भारतीय संविधान के किस अनुच्छेद में 'अस्पृश्यता का अंत' दिया गया है?",
+            options: ["अनुच्छेद 14", "अनुच्छेद 17", "अनुच्छेद 21", "अनुच्छेद 32"],
+            answer: 1,
+            explanation: "संविधान का अनुच्छेद 17 अस्पृश्यता (छुआछूत) को समाप्त करता है।"
+          },
+          {
+            q: "महात्मा गांधी ने 'करो या मरो' का नारा किस आंदोलन के दौरान दिया था?",
+            options: ["असहयोग आंदोलन", "सविनय अवज्ञा आंदोलन", "भारत छोड़ो आंदोलन", "चंपारण सत्याग्रह"],
+            answer: 2,
+            explanation: "1942 के भारत छोड़ो आंदोलन के दौरान गांधीजी ने 'करो या मरो' का नारा दिया।"
+          },
+          {
+            q: "राज्यसभा के सदस्यों का कार्यकाल कितने वर्ष का होता है?",
+            options: ["4 वर्ष", "5 वर्ष", "6 वर्ष", "स्थायी"],
+            answer: 2,
+            explanation: "राज्यसभा एक स्थायी सदन है, लेकिन इसके प्रत्येक सदस्य का कार्यकाल 6 वर्ष का होता है।"
+          }
+        ]
+      },
+      {
+        id: "geo-1",
+        category: "भूगोल (Geography)",
+        title: "भारत का भूगोल मॉक टेस्ट",
+        timeMinutes: 5,
+        questions: [
+          {
+            q: "क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राज्य कौन-सा है?",
+            options: ["राजस्थान", "मध्य प्रदेश", "महाराष्ट्र", "उत्तर प्रदेश"],
+            answer: 0,
+            explanation: "क्षेत्रफल के अनुसार राजस्थान भारत का सबसे बड़ा राज्य है (3,42,239 वर्ग किमी)।"
+          },
+          {
+            q: "भारत में बहने वाली सबसे लंबी नदी कौन-सी है?",
+            options: ["गोदावरी", "गंगा", "नर्मदा", "कृष्णा"],
+            answer: 1,
+            explanation: "गंगा भारत की सबसे लंबी नदी है, जिसकी कुल लंबाई लगभग 2525 किमी है।"
+          },
+          {
+            q: "काजीरंगा राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+            options: ["उत्तराखंड", "केरल", "असम", "मध्य प्रदेश"],
+            answer: 2,
+            explanation: "काजीरंगा राष्ट्रीय उद्यान असम में है और यह एक सींग वाले गैंडे के लिए प्रसिद्ध है।"
+          },
+          {
+            q: "सूर्य के सबसे निकट स्थित ग्रह कौन-सा है?",
+            options: ["बुध (Mercury)", "शुक्र (Venus)", "पृथ्वी (Earth)", "मंगल (Mars)"],
+            answer: 0,
+            explanation: "बुध (Mercury) सौरमंडल का सबसे छोटा और सूर्य के सबसे निकट का ग्रह है।"
+          },
+          {
+            q: "भाखड़ा नांगल बांध किस नदी पर बनाया गया है?",
+            options: ["रावी", "सतलुज", "ब्यास", "चिनाब"],
+            answer: 1,
+            explanation: "भाखड़ा नांगल बांध हिमाचल प्रदेश और पंजाब की सीमा पर सतलुज नदी पर बना है।"
+          }
+        ]
+      },
+      {
+        id: "computer-1",
+        category: "कंप्यूटर ज्ञान",
+        title: "कंप्यूटर व डिजिटल GK टेस्ट",
+        timeMinutes: 5,
+        questions: [
+          {
+            q: "कंप्यूटर में CPU का पूरा नाम क्या होता है?",
+            options: ["Central Program Unit", "Central Processing Unit", "Control Power Unit", "Central Personal Unit"],
+            answer: 1,
+            explanation: "CPU का पूरा नाम Central Processing Unit होता है, इसे कंप्यूटर का मस्तिष्क भी कहते हैं।"
+          },
+          {
+            q: "1 KB (Kilobyte) में कितने Bytes होते हैं?",
+            options: ["512 Bytes", "1000 Bytes", "1024 Bytes", "2048 Bytes"],
+            answer: 2,
+            explanation: "बाइनरी प्रणाली में 1 किलोबाइट (KB) बराबर 1024 बाइट्स होते हैं।"
+          },
+          {
+            q: "WWW (World Wide Web) के आविष्कारक कौन हैं?",
+            options: ["टिम बर्नर्स-ली", "चार्ल्स बैबेज", "बिल गेट्स", "एलन ट्यूरिंग"],
+            answer: 0,
+            explanation: "टिम बर्नर्स-ली ने 1989 में वर्ल्ड वाइड वेब (WWW) का आविष्कार किया था।"
+          },
+          {
+            q: "RAM किस प्रकार की मेमोरी है?",
+            options: ["स्थायी (Non-volatile)", "अस्थायी (Volatile)", "सेकेंडरी मेमोरी", "ऑप्टिकल मेमोरी"],
+            answer: 1,
+            explanation: "RAM एक अस्थायी (Volatile) मेमोरी है; कंप्यूटर बंद होने पर इसका डेटा मिट जाता है।"
+          },
+          {
+            q: "HTML का पूरा नाम क्या है?",
+            options: ["HyperText Markup Language", "HighText Machine Language", "HyperTool Multi Language", "HyperText Making Link"],
+            answer: 0,
+            explanation: "HTML (HyperText Markup Language) का उपयोग वेब पेज बनाने के लिए किया जाता है।"
+          }
+        ]
+      },
+      {
+        id: "iq-1",
+        category: "IQ एवं रीजनिंग",
+        title: "IQ Master रीजनिंग प्रैक्टिस टेस्ट",
+        timeMinutes: 5,
+        questions: [
+          {
+            q: "दी गई श्रृंखला को पूरा करें: 2, 6, 12, 20, 30, ?",
+            options: ["36", "40", "42", "44"],
+            answer: 2,
+            explanation: "अंतर क्रमशः +4, +6, +8, +10 बढ़ रहा है। अगला अंतर +12 होगा: 30 + 12 = 42।"
+          },
+          {
+            q: "यदि A = 1 और CAT = 24 है, तो DOG का मान क्या होगा?",
+            options: ["24", "26", "28", "30"],
+            answer: 1,
+            explanation: "अक्षरों के स्थान जोड़ने पर: D(4) + O(15) + G(7) = 26।"
+          },
+          {
+            q: "एक घड़ी में ठीक 3:00 बजे हैं, तो घंटे और मिनट की सुई के बीच कितने डिग्री का कोण बनेगा?",
+            options: ["45°", "60°", "90°", "120°"],
+            answer: 2,
+            explanation: "प्रत्येक 1 घंटे की दूरी पर 30° का कोण होता है, इसलिए 3 × 30° = 90°।"
+          },
+          {
+            q: "निम्न में से कौन सबसे अलग (Odd one out) है?",
+            options: ["गाय", "बकरी", "शेर", "भैंस"],
+            answer: 2,
+            explanation: "शेर मांसाहारी जानवर है, जबकि गाय, बकरी और भैंस शाकाहारी हैं।"
+          },
+          {
+            q: "यदि किसी महीने की 5 तारीख को सोमवार है, तो उसी महीने की 20 तारीख को कौन-सा दिन होगा?",
+            options: ["सोमवार", "मंगलवार", "बुधवार", "रविवार"],
+            answer: 1,
+            explanation: "5 + 14 = 19 तारीख को भी सोमवार होगा, इसलिए 20 तारीख को मंगलवार होगा।"
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // वेबसाइट लॉजिक
+    // =========================================================================
+    const allScreenIds = [
+      "home-screen", "quiz-screen", "result-screen",
+      "notes-screen", "about-screen", "contact-screen",
+      "privacy-screen", "disclaimer-screen"
+    ];
+
+    let currentQuiz = null;
+    let currentIdx = 0;
+    let userAnswers = [];
+    let timerInterval = null;
+    let timeLeft = 0;
+
+    const quizListEl = document.getElementById("quiz-list");
+    const quizTitleEl = document.getElementById("quiz-title");
+    const questionProgressEl = document.getElementById("question-progress");
+    const timerDisplayEl = document.getElementById("timer-display");
+    const progressFillEl = document.getElementById("progress-fill");
+    const paletteEl = document.getElementById("question-palette");
+    const questionTextEl = document.getElementById("question-text");
+    const optionsContainerEl = document.getElementById("options-container");
+
+    const prevBtn = document.getElementById("prev-btn");
+    const clearBtn = document.getElementById("clear-btn");
+    const nextBtn = document.getElementById("next-btn");
+    const submitQuizBtn = document.getElementById("submit-quiz-btn");
+
+    const submitModal = document.getElementById("submit-modal");
+    const modalMsgEl = document.getElementById("modal-msg");
+    const cancelSubmitBtn = document.getElementById("cancel-submit-btn");
+    const confirmSubmitBtn = document.getElementById("confirm-submit-btn");
+
+    const letters = ["A", "B", "C", "D"];
+
+    function showScreen(screenId) {
+      if (screenId !== "quiz-screen") {
+        clearInterval(timerInterval);
+        submitModal.classList.add("hidden");
+      }
+      allScreenIds.forEach((id) => {
+        document.getElementById(id).classList.add("hidden");
+      });
+      document.getElementById(screenId).classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function navigateTo(screenId, btnEl) {
+      document.querySelectorAll(".nav-btn").forEach((b) => b.classList.remove("active"));
+      if (btnEl) {
+        btnEl.classList.add("active");
+      } else {
+        const navBtns = document.querySelectorAll(".nav-btn");
+        if (screenId === "home-screen" && navBtns[0]) navBtns[0].classList.add("active");
+        if (screenId === "notes-screen" && navBtns[1]) navBtns[1].classList.add("active");
+        if (screenId === "about-screen" && navBtns[2]) navBtns[2].classList.add("active");
+        if (screenId === "contact-screen" && navBtns[3]) navBtns[3].classList.add("active");
+      }
+      showScreen(screenId);
+    }
+
+    function renderHome() {
+      quizListEl.innerHTML = "";
+      quizzes.forEach((quiz) => {
+        const card = document.createElement("div");
+        card.className = "quiz-card";
+        card.innerHTML = `
+          <div>
+            <span class="quiz-tag">${quiz.category}</span>
+            <h3>${quiz.title}</h3>
+            <p class="quiz-meta">📌 ${quiz.questions.length} प्रश्न &nbsp;|&nbsp; ⏳ ${quiz.timeMinutes} मिनट</p>
+          </div>
+          <button class="btn btn-primary" onclick="startQuiz('${quiz.id}')">टेस्ट शुरू करें ▶</button>
+        `;
+        quizListEl.appendChild(card);
+      });
+    }
+
+    function startQuiz(quizId) {
+      currentQuiz = quizzes.find((q) => q.id === quizId);
+      if (!currentQuiz) return;
+
+      currentIdx = 0;
+      userAnswers = new Array(currentQuiz.questions.length).fill(null);
+      timeLeft = currentQuiz.timeMinutes * 60;
+
+      quizTitleEl.textContent = currentQuiz.title;
+      showScreen("quiz-screen");
+      renderQuestion();
+      startTimer();
+    }
+
+    function startTimer() {
+      clearInterval(timerInterval);
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        timeLeft--;
+        updateTimerDisplay();
+        if (timeLeft <= 0) {
+          clearInterval(timerInterval);
+          submitModal.classList.add("hidden");
+          finishQuiz();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const mins = Math.floor(timeLeft / 60);
+      const secs = timeLeft % 60;
+      timerDisplayEl.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    }
+
+    function renderPalette() {
+      paletteEl.innerHTML = "";
+      currentQuiz.questions.forEach((_, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "palette-btn";
+        if (userAnswers[idx] !== null) btn.classList.add("answered");
+        if (idx === currentIdx) btn.classList.add("active");
+        btn.textContent = idx + 1;
+        btn.onclick = () => {
+          currentIdx = idx;
+          renderQuestion();
+        };
+        paletteEl.appendChild(btn);
+      });
+    }
+
+    function renderQuestion() {
+      const total = currentQuiz.questions.length;
+      const qObj = currentQuiz.questions[currentIdx];
+
+      questionProgressEl.textContent = `प्रश्न ${currentIdx + 1} / ${total}`;
+      progressFillEl.style.width = `${((currentIdx + 1) / total) * 100}%`;
+      questionTextEl.textContent = `Q${currentIdx + 1}. ${qObj.q}`;
+
+      optionsContainerEl.innerHTML = "";
+      qObj.options.forEach((optText, optIdx) => {
+        const optEl = document.createElement("div");
+        optEl.className = "option-item";
+        if (userAnswers[currentIdx] === optIdx) {
+          optEl.classList.add("selected");
+        }
+        optEl.innerHTML = `
+          <span class="option-letter">${letters[optIdx] || optIdx + 1}</span>
+          <span>${optText}</span>
+        `;
+        optEl.onclick = () => {
+          userAnswers[currentIdx] = optIdx;
+          renderQuestion();
+        };
+        optionsContainerEl.appendChild(optEl);
+      });
+
+      prevBtn.disabled = currentIdx === 0;
+      nextBtn.classList.toggle("hidden", currentIdx === total - 1);
+      renderPalette();
+    }
+
+    prevBtn.onclick = () => {
+      if (currentIdx > 0) {
+        currentIdx--;
+        renderQuestion();
+      }
+    };
+
+    nextBtn.onclick = () => {
+      if (currentIdx < currentQuiz.questions.length - 1) {
+        currentIdx++;
+        renderQuestion();
+      }
+    };
+
+    clearBtn.onclick = () => {
+      userAnswers[currentIdx] = null;
+      renderQuestion();
+    };
+
+    submitQuizBtn.onclick = () => {
+      const answeredCount = userAnswers.filter((a) => a !== null).length;
+      const total = currentQuiz.questions.length;
+      modalMsgEl.textContent = `आपने ${total} में से ${answeredCount} प्रश्नों के उत्तर दिए हैं। क्या आप टेस्ट समाप्त करना चाहते हैं?`;
+      submitModal.classList.remove("hidden");
+    };
+
+    cancelSubmitBtn.onclick = () => {
+      submitModal.classList.add("hidden");
+    };
+
+    confirmSubmitBtn.onclick = () => {
+      submitModal.classList.add("hidden");
+      finishQuiz();
+    };
+
+    function finishQuiz() {
+      clearInterval(timerInterval);
+
+      let correct = 0;
+      let wrong = 0;
+      let skipped = 0;
+
+      const reviewContainer = document.getElementById("review-container");
+      reviewContainer.innerHTML = "";
+
+      currentQuiz.questions.forEach((qObj, idx) => {
+        const userAns = userAnswers[idx];
+        let statusClass = "";
+        let statusText = "";
+
+        if (userAns === null) {
+          skipped++;
+          statusClass = "skipped-box";
+          statusText = "⚠️ छोड़ा गया";
+        } else if (userAns === qObj.answer) {
+          correct++;
+          statusClass = "correct-box";
+          statusText = "✅ सही उत्तर";
+        } else {
+          wrong++;
+          statusClass = "wrong-box";
+          statusText = "❌ गलत उत्तर";
+        }
+
+        const item = document.createElement("div");
+        item.className = `review-item ${statusClass}`;
+        item.innerHTML = `
+          <div style="display:flex; justify-content:space-between; gap:8px; margin-bottom:6px;">
+            <strong>प्रश्न ${idx + 1}: ${qObj.q}</strong>
+            <span style="white-space:nowrap; font-size:0.85rem; font-weight:600;">${statusText}</span>
+          </div>
+          <p style="font-size:0.9rem;">आपका उत्तर: <strong>${userAns !== null ? qObj.options[userAns] : "कोई नहीं"}</strong></p>
+          <p style="font-size:0.9rem; color: var(--success);">सही उत्तर: <strong>${qObj.options[qObj.answer]}</strong></p>
+          <div class="explanation"><strong>व्याख्या:</strong> ${qObj.explanation}</div>
+        `;
+        reviewContainer.appendChild(item);
+      });
+
+      const total = currentQuiz.questions.length;
+      const percent = Math.round((correct / total) * 100);
+
+      document.getElementById("result-quiz-title").textContent = currentQuiz.title;
+      document.getElementById("score-main").textContent = `${correct}/${total}`;
+      document.getElementById("stat-correct").textContent = correct;
+      document.getElementById("stat-wrong").textContent = wrong;
+      document.getElementById("stat-skipped").textContent = skipped;
+      document.getElementById("stat-percent").textContent = `${percent}%`;
+
+      let badge = "अच्छा प्रयास! थोड़ा और अभ्यास करें।";
+      if (percent >= 80) badge = "🏆 शानदार प्रदर्शन! आपकी तैयारी बेहतरीन है।";
+      else if (percent >= 50) badge = "👍 बढ़िया! आप सही दिशा में हैं।";
+      document.getElementById("score-badge").textContent = badge;
+
+      showScreen("result-screen");
+    }
+
+    document.getElementById("retry-btn").onclick = () => {
+      if (currentQuiz) startQuiz(currentQuiz.id);
+    };
+
+    document.getElementById("home-btn").onclick = () => {
+      navigateTo("home-screen");
+    };
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      document.getElementById("contact-status").textContent =
+        "धन्यवाद! आपका संदेश दर्ज कर लिया गया है।";
+      e.target.reset();
+    }
+
+    renderHome();
+  </script>
+</body>
+</html>
